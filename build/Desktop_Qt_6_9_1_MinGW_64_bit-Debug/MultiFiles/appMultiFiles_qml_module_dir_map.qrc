@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/MultiFiles">D:/qml/MultiFiles/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/MultiFiles</file>
+
+  </qresource>
+</RCC>

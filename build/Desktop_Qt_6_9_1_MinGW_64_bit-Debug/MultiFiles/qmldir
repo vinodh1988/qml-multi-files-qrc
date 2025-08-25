@@ -1,0 +1,4 @@
+module MultiFiles
+typeinfo appMultiFiles.qmltypes
+prefer :/qt/qml/MultiFiles/
+

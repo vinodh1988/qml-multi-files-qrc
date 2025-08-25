@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/logo.png</file>
+        <file>Colors.qml</file>
+        <file>Fonts.qml</file>
+        <file>Main.qml</file>
+        <file>TabPage.qml</file>
+        <file>Theme.qml</file>
+    </qresource>
+</RCC>

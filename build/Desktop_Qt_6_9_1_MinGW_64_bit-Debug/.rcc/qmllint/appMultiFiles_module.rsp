@@ -1,0 +1,8 @@
+-I
+D:/qml/MultiFiles/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug
+-I
+D:/Qt/6.9.1/mingw_64/qml
+--resource
+D:/qml/MultiFiles/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qmake_MultiFiles.qrc
+--module
+MultiFiles
